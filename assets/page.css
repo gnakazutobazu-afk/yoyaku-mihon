@@ -1,0 +1,14 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#222;background:#fff;font:16px/1.8 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif}
+.mihon{position:sticky;top:0;z-index:50;background:#7a1f1f;color:#fff;text-align:center;padding:8px 14px;font-size:14px;line-height:1.6}
+.mihon b{display:inline-block}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 72px}
+h1{font-size:26px;font-weight:600;margin:8px 0 22px;line-height:1.5}
+.guide{background:#f7f3ec;border-radius:6px;padding:16px 20px;margin:0 0 28px;font-size:15px}
+.guide h2{font-size:16px;margin:0 0 6px}.guide ul{margin:0;padding-left:1.2em}.guide a,.guide button{color:#7a1f1f}
+.guide button{font:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.guide p{margin:8px 0 0;font-size:14px;color:#555}
+.wp-block-columns{display:flex;gap:18px;margin:0 0 20px}.wp-block-column{flex:1;border-style:solid;display:flex;flex-direction:column;justify-content:space-between}
+.wp-block-column p{margin:0 0 14px}.wp-block-button__link{display:inline-block;background:#222;color:#fff;text-decoration:none;padding:10px 20px;border-radius:4px;font-size:15px}
+@media(max-width:640px){.wp-block-columns{flex-direction:column}h1{font-size:22px}}
+#yoyaku-calendar{scroll-margin-top:90px}
