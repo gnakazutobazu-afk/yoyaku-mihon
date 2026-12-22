@@ -12,3 +12,8 @@ h1{font-size:26px;font-weight:600;margin:8px 0 22px;line-height:1.5}
 .wp-block-column p{margin:0 0 14px}.wp-block-button__link{display:inline-block;background:#222;color:#fff;text-decoration:none;padding:10px 20px;border-radius:4px;font-size:15px}
 @media(max-width:640px){.wp-block-columns{flex-direction:column}h1{font-size:22px}}
 #yoyaku-calendar{scroll-margin-top:90px}
+.iriguchi{margin:0 0 36px}.iriguchi h2,.cal{font-size:19px;margin:0 0 12px}.iriguchi h3{font-size:16px;margin:24px 0 10px}
+.door{display:flex;gap:18px;align-items:center;border:1px solid #bbb;border-radius:6px;padding:14px 18px;margin:0 0 10px;color:#222;text-decoration:none}
+.door:hover,.door:focus{border-color:#7a1f1f;background:#fbf8f3}.door .n{flex:0 0 116px;font-weight:600;font-size:17px;color:#7a1f1f}
+.door .t{flex:1;font-size:15px;line-height:1.7}.door b{display:block;font-size:17px}.door i{display:block;font-style:normal;font-size:13px;color:#666}.door:after{content:"›";font-size:26px;color:#7a1f1f}
+@media(max-width:640px){.door{gap:12px;padding:12px 14px}.door .n{flex-basis:84px;font-size:15px}}
