@@ -77,7 +77,7 @@
   reservation_info.today = String(today);
   // 「◯月のカレンダーを開く」は、過ぎた月を指さないように進める（室内のお席の時期＝4月まで）
   var fuyu = document.getElementById('fuyu'), w = ymdJst(plus + 10), wm = Math.floor(w / 100) % 100, wy = Math.floor(w / 10000);
-  if (fuyu && wy === 2027 && wm >= 2 && wm <= 4) { fuyu.href = 'index.html?m=2027-0' + wm + '#yoyaku-calendar'; fuyu.textContent = wm + '月のカレンダーを開く'; }
+  if (fuyu && wy === 2027 && wm >= 2 && wm <= 4) { fuyu.href = 'seats.html?m=2027-0' + wm; fuyu.textContent = wm + '月のカレンダーを開く'; }
   var q = /[?&]m=(\d{4})-(\d{1,2})/.exec(location.search);
   if (q && D.months[q[1] + '-' + parseInt(q[2], 10)]) { reservation_info.year = q[1]; reservation_info.month = String(parseInt(q[2], 10)); reservation_info.day = '1'; }
 })();
